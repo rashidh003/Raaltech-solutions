@@ -1,11 +1,11 @@
 /* =========================================================
-   I³RC — International Industry, Institutions, Innovation & Research Consortium
+   I³RC — International Industry, Institutions, Research Consortium
    Shared header / footer + site behaviour
    ========================================================= */
 
 /* ---- Site settings: edit these in one place ---- */
 const SITE = {
-  name: "International Industry, Institutions, Innovation & Research Consortium",
+  name: "International Industry, Institutions, Research Consortium",
   short: "I³RC",
   tagline: "Collaborate. Innovate. Protect.",
   // Number shown for calls and queries
