@@ -1,11 +1,11 @@
 /* =========================================================
-   I³RC — International Industry, Institutions, Research Consortium
+   I³RC — International Industry, Institutions & Research Consortium
    Shared header / footer + site behaviour
    ========================================================= */
 
 /* ---- Site settings: edit these in one place ---- */
 const SITE = {
-  name: "International Industry, Institutions, Research Consortium",
+  name: "International Industry, Institutions & Research Consortium",
   short: "I³RC",
   tagline: "Collaborate. Innovate. Protect.",
   // Number shown for calls and queries
@@ -17,7 +17,7 @@ const SITE = {
   // Put the address between the quotes, e.g. "yourname@gmail.com". The first
   // submission sends a one-time activation email to that inbox — click it once.
   formEmail: "",
-  email: "iiirc@gmail.com", // official e-mail address shown across the site
+  email: "i3rconsortium.office@gmail.com", // official e-mail address shown across the site
   // Postal address shown on the Contact page and in the footer. Use "\n" for line breaks.
   address: "",
   conferenceUrl: "https://iciprrdac.com/",
